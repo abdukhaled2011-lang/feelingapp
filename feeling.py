@@ -16,7 +16,7 @@ status = st.selectbox("How are you feeling right now ?",("Happy","Sad","cold"))
 
 if st.button("Discover your look"):
   if status == "Happy":
-    st.ballons()
+    st.balloons()
     st.success("What a wonderful day")
   elif status == "Sad" :
     st.info("Do not be sad;tomorrow will be better")
